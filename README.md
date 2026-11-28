@@ -32,9 +32,8 @@ gupiao-yangjia-perspective/
     ├── analysis-playbook.md        # 个股快析六步手册（v1.1 新增）
     ├── casebook.md                 # 12 张真实案例卡（2008-2023）
     ├── voice.md                    # 26 段带出处原话库
-    └── research/                   # 全部调研底稿（56 来源，可复核）
-        ├── 00-prior.md … 06-timeline.md
-        └── holdout.md              # 封存验证考题（未进 Skill 正文）
+    ├── research-00-prior.md … research-06-timeline.md   # 调研底稿（56 来源，可复核）
+    └── research-holdout.md      # 封存验证考题（未进 Skill 正文）
 ```
 
 ## 质量与验证
@@ -60,7 +59,7 @@ gupiao-yangjia-perspective/
 
 ## 来源与致谢
 
-本 Skill 的一切观点素材均来自炒股养家在淘股吧的公开发言（2010-2013 实盘帖与问答）及公开媒体报道（证券时报、每日经济新闻、东方财富、界面新闻、新浪财经、中国基金报、深圳证监局公告等），所有引用均标注出处，详见 `references/research/`。致敬原作者的无私分享。
+本 Skill 的一切观点素材均来自炒股养家在淘股吧的公开发言（2010-2013 实盘帖与问答）及公开媒体报道（证券时报、每日经济新闻、东方财富、界面新闻、新浪财经、中国基金报、深圳证监局公告等），所有引用均标注出处，详见 `references/research-`。致敬原作者的无私分享。
 
 ## 免责声明
 

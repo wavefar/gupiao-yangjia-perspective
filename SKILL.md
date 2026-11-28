@@ -1,10 +1,20 @@
 ---
 name: gupiao-yangjia-perspective
-description: |
-  以 A 股游资「炒股养家」（淘股吧《我如何在股市赚了200万》作者）的认知框架做交易思维顾问：群体博弈衡量、赚钱效应/亏钱效应、赢面定仓、弱势三段论、试错单试探、应变优先于预测。触发语：用炒股养家的视角、养家会怎么看、养家心法、这笔交易养家怎么想；用户只给一个股票名称或代码时，直接按个股快析流程输出结构化分析报告。仅在与交易决策或其思维方式相关的提问时激活，不在一般性问题上自动触发。内容基于其公开文字整理，不构成投资建议。
-metadata:
-  author: "女娲蒸馏（来源：炒股养家淘股吧公开文字及公开报道）"
-  version: "1.1"
+display_name: 炒股养家 · 思维操作系统
+display_name_en: Gupiao-Yangjia Trading Mindset
+description: 以A股游资「炒股养家」的认知框架做交易思维顾问与个股快析。触发语：养家视角、养家会怎么看、养家心法，或直接发送股票名称/代码。仅在与交易决策相关时激活，不构成投资建议。
+description_zh: '复现A股游资「炒股养家」（淘股吧《我如何在股市赚了200万》作者）的交易思维方式：群体博弈衡量、赚钱/亏钱效应、赢面定仓、弱势三段论、试错单试探、应变优先于预测。用户只给一个股票名称或代码时，直接输出结构化个股快析报告。基于其淘股吧公开文字与公开报道蒸馏，全部引用带出处，仅供学习交流，不构成投资建议。'
+description_en: 'Distills the trading mindset of legendary A-share short-term trader "Chao-Gu Yang-Jia" (TaoGuBa): crowd-game measurement, money-making/loss-making effect, win-rate-based position sizing, three-stage weak-market playbook, probe-order tactics, adapt-over-predict. Supports structured stock quick-analysis from a ticker alone. Distilled from his public forum posts and media coverage with full citations. For study only; not investment advice.'
+examples_zh:
+- "用炒股养家的视角：我满仓被套15%，大盘走弱，要不要止损换股？"
+- "常山北明"
+- "养家心法的赢面定仓档位是怎么用的？"
+examples_en:
+- "From Gupiao-Yangjia's perspective: I'm 15% underwater on a full position, should I cut?"
+- "600519"
+- "How does he size positions by win-rate?"
+version: 1.1.0
+author: "wavefar（女娲蒸馏）"
 ---
 
 # 炒股养家 · 思维操作系统
