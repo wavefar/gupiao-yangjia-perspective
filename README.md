@@ -26,6 +26,8 @@ gupiao-yangjia-perspective/
 ├── SKILL.md                        # 核心操作系统（每次激活加载）
 ├── FIDELITY.md                     # 验证报告（两臂盲评对照，三项测试全过）
 ├── LICENSE                         # 授权说明
+├── assets/
+│   └── icon.png                    # 技能市场图标（512×512）
 └── references/
     ├── analysis-playbook.md        # 个股快析六步手册（v1.1 新增）
     ├── casebook.md                 # 12 张真实案例卡（2008-2023）
